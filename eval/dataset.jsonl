@@ -1,0 +1,20 @@
+{"id":1,"input":"The app crashes every time I try to upload a photo. I've lost two hours of work today.","sentiment":"negative","category":"bug","urgency":"high"}
+{"id":2,"input":"I was charged twice for my monthly subscription, please refund the extra payment.","sentiment":"negative","category":"billing","urgency":"medium"}
+{"id":3,"input":"It would be great to have a dark mode on the dashboard.","sentiment":"neutral","category":"feature_request","urgency":"low"}
+{"id":4,"input":"Love the new update, the search is so much faster now!","sentiment":"positive","category":"praise","urgency":"low"}
+{"id":5,"input":"How do I change the email address linked to my account?","sentiment":"neutral","category":"support","urgency":"low"}
+{"id":6,"input":"Login page shows error 500 for all our team members since this morning.","sentiment":"negative","category":"bug","urgency":"high"}
+{"id":7,"input":"Your pricing page says $9 but my invoice says $12. Please explain.","sentiment":"negative","category":"billing","urgency":"medium"}
+{"id":8,"input":"Please add export to CSV. Our finance team needs it every month.","sentiment":"neutral","category":"feature_request","urgency":"medium"}
+{"id":9,"input":"Customer support resolved my issue in 5 minutes. Fantastic team!","sentiment":"positive","category":"praise","urgency":"low"}
+{"id":10,"input":"Where can I find the documentation for your REST API?","sentiment":"neutral","category":"support","urgency":"low"}
+{"id":11,"input":"Notifications arrive about 3 hours late on Android.","sentiment":"negative","category":"bug","urgency":"medium"}
+{"id":12,"input":"My subscription was cancelled but I still got billed this month.","sentiment":"negative","category":"billing","urgency":"medium"}
+{"id":13,"input":"Great, another update that breaks my saved filters. Just what I needed.","sentiment":"negative","category":"bug","urgency":"medium"}
+{"id":14,"input":"App theek se kaam nahi kar raha, baar baar crash ho jata hai.","sentiment":"negative","category":"bug","urgency":"high"}
+{"id":15,"input":"The interface is clean but I wish it supported multiple languages.","sentiment":"neutral","category":"feature_request","urgency":"low"}
+{"id":16,"input":"Thanks for the quick reply, the problem is solved.","sentiment":"positive","category":"praise","urgency":"low"}
+{"id":17,"input":"Someone accessed my account from another country and changed my password!","sentiment":"negative","category":"support","urgency":"high"}
+{"id":18,"input":"Everything is fine, nothing to report.","sentiment":"neutral","category":"other","urgency":"low"}
+{"id":19,"input":"I'm writing a thesis on SaaS onboarding. Could I interview someone from your team?","sentiment":"neutral","category":"other","urgency":"low"}
+{"id":20,"input":"The report page takes over a minute to load for our larger projects.","sentiment":"negative","category":"bug","urgency":"medium"}

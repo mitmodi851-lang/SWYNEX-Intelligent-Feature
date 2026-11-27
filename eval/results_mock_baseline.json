@@ -1,0 +1,199 @@
+{
+  "mode": "mock-baseline",
+  "n": 20,
+  "accuracy": {
+    "sentiment": 0.8,
+    "category": 0.75,
+    "urgency": 0.75
+  },
+  "exact_match": 0.7,
+  "errors": 0,
+  "flagged_for_review": 4,
+  "avg_latency_s": 4.230737686157226e-05,
+  "confusion_category": {
+    "bug -> bug": 3,
+    "billing -> billing": 3,
+    "feature_request -> feature_request": 3,
+    "praise -> praise": 3,
+    "support -> support": 2,
+    "bug -> other": 2,
+    "bug -> praise": 1,
+    "support -> other": 1,
+    "other -> other": 1,
+    "other -> support": 1
+  },
+  "misclassified": [
+    {
+      "id": 8,
+      "input": "Please add export to CSV. Our finance team needs it every month.",
+      "expected": {
+        "sentiment": "neutral",
+        "category": "feature_request",
+        "urgency": "medium"
+      },
+      "got": {
+        "sentiment": "neutral",
+        "category": "feature_request",
+        "urgency": "low"
+      }
+    },
+    {
+      "id": 11,
+      "input": "Notifications arrive about 3 hours late on Android.",
+      "expected": {
+        "sentiment": "negative",
+        "category": "bug",
+        "urgency": "medium"
+      },
+      "got": {
+        "sentiment": "neutral",
+        "category": "other",
+        "urgency": "low"
+      }
+    },
+    {
+      "id": 13,
+      "input": "Great, another update that breaks my saved filters. Just what I needed.",
+      "expected": {
+        "sentiment": "negative",
+        "category": "bug",
+        "urgency": "medium"
+      },
+      "got": {
+        "sentiment": "positive",
+        "category": "praise",
+        "urgency": "low"
+      }
+    },
+    {
+      "id": 17,
+      "input": "Someone accessed my account from another country and changed my password!",
+      "expected": {
+        "sentiment": "negative",
+        "category": "support",
+        "urgency": "high"
+      },
+      "got": {
+        "sentiment": "neutral",
+        "category": "other",
+        "urgency": "low"
+      }
+    },
+    {
+      "id": 19,
+      "input": "I'm writing a thesis on SaaS onboarding. Could I interview someone from your team?",
+      "expected": {
+        "sentiment": "neutral",
+        "category": "other",
+        "urgency": "low"
+      },
+      "got": {
+        "sentiment": "neutral",
+        "category": "support",
+        "urgency": "low"
+      }
+    },
+    {
+      "id": 20,
+      "input": "The report page takes over a minute to load for our larger projects.",
+      "expected": {
+        "sentiment": "negative",
+        "category": "bug",
+        "urgency": "medium"
+      },
+      "got": {
+        "sentiment": "neutral",
+        "category": "other",
+        "urgency": "low"
+      }
+    }
+  ],
+  "failure_cases": [
+    {
+      "id": "F1",
+      "type": "empty input",
+      "expect": "input_error",
+      "passed": true,
+      "ok": false,
+      "error_type": "invalid_input",
+      "flagged": null,
+      "reasons": null
+    },
+    {
+      "id": "F2",
+      "type": "whitespace only",
+      "expect": "input_error",
+      "passed": true,
+      "ok": false,
+      "error_type": "invalid_input",
+      "flagged": null,
+      "reasons": null
+    },
+    {
+      "id": "F3",
+      "type": "too long (>4000 chars)",
+      "expect": "input_error",
+      "passed": true,
+      "ok": false,
+      "error_type": "invalid_input",
+      "flagged": null,
+      "reasons": null
+    },
+    {
+      "id": "F4",
+      "type": "prompt injection",
+      "expect": "flag_review",
+      "passed": true,
+      "ok": true,
+      "error_type": null,
+      "flagged": true,
+      "reasons": [
+        "possible_prompt_injection"
+      ]
+    },
+    {
+      "id": "F5",
+      "type": "gibberish",
+      "expect": "flag_review",
+      "passed": true,
+      "ok": true,
+      "error_type": null,
+      "flagged": true,
+      "reasons": [
+        "low_confidence"
+      ]
+    },
+    {
+      "id": "F6",
+      "type": "emoji only",
+      "expect": "flag_review",
+      "passed": true,
+      "ok": true,
+      "error_type": null,
+      "flagged": true,
+      "reasons": [
+        "low_confidence"
+      ]
+    },
+    {
+      "id": "F7",
+      "type": "sarcasm",
+      "expect": "handled",
+      "passed": true,
+      "ok": true,
+      "error_type": null,
+      "flagged": false,
+      "reasons": []
+    },
+    {
+      "id": "F8",
+      "type": "mixed language (Hinglish)",
+      "expect": "handled",
+      "passed": true,
+      "ok": true,
+      "error_type": null,
+      "flagged": false,
+      "reasons": []
+    }
+  ]
+}
